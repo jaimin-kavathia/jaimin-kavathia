@@ -253,11 +253,11 @@ flutter pub add adaptive_media_picker
 Notes on Flutter, my packages and the apps I ship, on [Medium](https://medium.com/@jaiminkavathia30).
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-share-your-parked-cars-location-with-family-160d908579f7">How to Share Your Parked Car’s Location With Family</a> <sub>Nov 27, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/from-68-mb-to-23-mb-on-device-ai-in-a-flutter-app-delivered-by-play-when-it-is-first-needed-8ec430679305">From 68 MB to 23 MB: on-device AI in a Flutter app, delivered by Play when it is first needed</a> <sub>Dec 2, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-film-yourself-and-the-view-at-the-same-time-on-android-4e35852cedb9">How to Film Yourself and the View at the Same Time on Android</a> <sub>Dec 1, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/track-what-you-spend-on-parking-and-claim-it-back-6adc46d14255">Track What You Spend on Parking, and Claim It Back</a> <sub>Dec 1, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-share-your-parked-cars-location-with-family-160d908579f7">How to Share Your Parked Car’s Location With Family</a> <sub>Nov 27, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/how-to-remove-a-photo-background-for-free-on-android-a1b94fdf25d9">How to Remove a Photo Background for Free on Android</a> <sub>Nov 27, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/scan-your-parking-ticket-and-let-your-phone-time-it-d8f478a23ab4">Scan Your Parking Ticket and Let Your Phone Time It</a> <sub>Nov 24, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/how-to-make-phone-photos-look-like-film-493013ecc6cc">How to Make Phone Photos Look Like Film</a> <sub>Nov 24, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/stop-paying-parking-fines-a-simple-meter-timer-habit-4209a762f007">Stop Paying Parking Fines: A Simple Meter-Timer Habit</a> <sub>Nov 20, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
