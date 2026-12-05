@@ -253,11 +253,11 @@ flutter pub add adaptive_media_picker
 Notes on Flutter, my packages and the apps I ship, on [Medium](https://medium.com/@jaiminkavathia30).
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-make-a-seamless-instagram-carousel-on-your-phone-e923141c324a">How to Make a Seamless Instagram Carousel on Your Phone</a> <sub>Dec 4, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-put-text-behind-a-person-in-a-photo-28f9599b9dad">How to Put Text Behind a Person in a Photo</a> <sub>Dec 5, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-make-a-seamless-instagram-carousel-on-your-phone-e923141c324a">How to Make a Seamless Instagram Carousel on Your Phone</a> <sub>Dec 4, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/street-cleaning-days-and-permit-renewals-reminders-that-save-you-a-fine-b7c10d8c82d0">Street-Cleaning Days and Permit Renewals: Reminders That Save You a Fine</a> <sub>Dec 4, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/from-68-mb-to-23-mb-on-device-ai-in-a-flutter-app-delivered-by-play-when-it-is-first-needed-8ec430679305">From 68 MB to 23 MB: on-device AI in a Flutter app, delivered by Play when it is first needed</a> <sub>Dec 2, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/how-to-film-yourself-and-the-view-at-the-same-time-on-android-4e35852cedb9">How to Film Yourself and the View at the Same Time on Android</a> <sub>Dec 1, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/track-what-you-spend-on-parking-and-claim-it-back-6adc46d14255">Track What You Spend on Parking, and Claim It Back</a> <sub>Dec 1, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
