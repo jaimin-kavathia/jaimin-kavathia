@@ -253,11 +253,11 @@ flutter pub add adaptive_media_picker
 Notes on Flutter, my packages and the apps I ship, on [Medium](https://medium.com/@jaiminkavathia30).
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-turn-a-wide-video-into-a-vertical-reel-without-losing-the-subject-b96b4eb14293">How to Turn a Wide Video into a Vertical Reel Without Losing the Subject</a> <sub>Dec 8, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/two-wheeler-parking-at-malls-and-stations-finding-your-bike-fast-89423afe33bb">Two-Wheeler Parking at Malls and Stations: Finding Your Bike Fast</a> <sub>Dec 11, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-edit-a-video-to-the-beat-of-a-song-on-your-phone-fceb72ce1838">How to Edit a Video to the Beat of a Song on Your Phone</a> <sub>Dec 11, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-turn-a-wide-video-into-a-vertical-reel-without-losing-the-subject-b96b4eb14293">How to Turn a Wide Video into a Vertical Reel Without Losing the Subject</a> <sub>Dec 8, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/airport-long-term-parking-a-five-minute-checklist-9ec12037422a">Airport Long-Term Parking: A Five-Minute Checklist</a> <sub>Dec 8, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/how-to-put-text-behind-a-person-in-a-photo-28f9599b9dad">How to Put Text Behind a Person in a Photo</a> <sub>Dec 5, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/how-to-make-a-seamless-instagram-carousel-on-your-phone-e923141c324a">How to Make a Seamless Instagram Carousel on Your Phone</a> <sub>Dec 4, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/street-cleaning-days-and-permit-renewals-reminders-that-save-you-a-fine-b7c10d8c82d0">Street-Cleaning Days and Permit Renewals: Reminders That Save You a Fine</a> <sub>Dec 4, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
