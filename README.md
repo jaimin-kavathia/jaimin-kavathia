@@ -253,11 +253,11 @@ flutter pub add adaptive_media_picker
 Notes on Flutter, my packages and the apps I ship, on [Medium](https://medium.com/@jaiminkavathia30).
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-make-a-photo-collage-without-a-watermark-on-android-631118f1de05">How to Make a Photo Collage Without a Watermark on Android</a> <sub>Dec 26, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/new-year-2027-photo-editing-12-ideas-for-your-story-and-status-9bb464f6552e">New Year 2027 Photo Editing: 12 Ideas for Your Story and Status</a> <sub>Dec 27, 2026</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-make-a-photo-collage-without-a-watermark-on-android-631118f1de05">How to Make a Photo Collage Without a Watermark on Android</a> <sub>Dec 26, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/android-ble-peripheral-mode-8-problems-and-fixes-42f49b7e5fb4">Android BLE Peripheral Mode: 8 Problems and Fixes</a> <sub>Dec 24, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/how-to-make-photo-collages-and-instagram-story-templates-on-your-phone-26f925562512">How to Make Photo Collages and Instagram Story Templates on Your Phone</a> <sub>Dec 22, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/how-to-compress-photos-and-videos-for-whatsapp-and-email-without-ruining-them-64a71f22a9f1">How to Compress Photos and Videos for WhatsApp and Email Without Ruining Them</a> <sub>Dec 18, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/i-built-a-parking-app-that-keeps-your-data-on-your-phone-what-i-learned-7e1aa3099712">I Built a Parking App That Keeps Your Data on Your Phone: What I Learned</a> <sub>Dec 18, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
