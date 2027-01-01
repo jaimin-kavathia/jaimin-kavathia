@@ -253,11 +253,11 @@ flutter pub add adaptive_media_picker
 Notes on Flutter, my packages and the apps I ship, on [Medium](https://medium.com/@jaiminkavathia30).
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-use-a-teleprompter-on-your-phone-for-reels-and-youtube-55a669af93c6">How to Use a Teleprompter on Your Phone for Reels and YouTube</a> <sub>Dec 29, 2026</sub></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://medium.com/@jaiminkavathia30/how-to-hide-faces-and-number-plates-before-you-post-a-photo-or-video-bb920c90c28d">How to Hide Faces and Number Plates Before You Post a Photo or Video</a> <sub>Jan 1, 2027</sub></li>
+<li><a href="https://medium.com/@jaiminkavathia30/how-to-use-a-teleprompter-on-your-phone-for-reels-and-youtube-55a669af93c6">How to Use a Teleprompter on Your Phone for Reels and YouTube</a> <sub>Dec 29, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/new-year-2027-photo-editing-12-ideas-for-your-story-and-status-9bb464f6552e">New Year 2027 Photo Editing: 12 Ideas for Your Story and Status</a> <sub>Dec 27, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/how-to-make-a-photo-collage-without-a-watermark-on-android-631118f1de05">How to Make a Photo Collage Without a Watermark on Android</a> <sub>Dec 26, 2026</sub></li>
 <li><a href="https://medium.com/@jaiminkavathia30/android-ble-peripheral-mode-8-problems-and-fixes-42f49b7e5fb4">Android BLE Peripheral Mode: 8 Problems and Fixes</a> <sub>Dec 24, 2026</sub></li>
-<li><a href="https://medium.com/@jaiminkavathia30/how-to-make-photo-collages-and-instagram-story-templates-on-your-phone-26f925562512">How to Make Photo Collages and Instagram Story Templates on Your Phone</a> <sub>Dec 22, 2026</sub></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
